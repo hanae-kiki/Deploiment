@@ -135,3 +135,204 @@
 [2026-03-31 08:52:50Z INFO Terminal] WRITE LINE: Current runner version: '2.333.1'
 [2026-03-31 08:52:50Z INFO Terminal] WRITE LINE: 2026-03-31 08:52:50Z: Listening for Jobs
 [2026-03-31 08:52:50Z INFO JobDispatcher] Set runner/worker IPC timeout to 30 seconds.
+[2026-03-31 09:14:42Z INFO BrokerMessageListener] Acknowledging runner request '17b58f76-49c3-5af2-9b15-1de3ad35f97e'.
+[2026-03-31 09:14:42Z INFO ConfigurationStore] HasCredentials()
+[2026-03-31 09:14:42Z INFO ConfigurationStore] stored True
+[2026-03-31 09:14:42Z INFO CredentialManager] GetCredentialProvider
+[2026-03-31 09:14:42Z INFO CredentialManager] Creating type OAuth
+[2026-03-31 09:14:42Z INFO CredentialManager] Creating credential type: OAuth
+[2026-03-31 09:14:42Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\hp\Desktop\Deploiment\actions-runner\.credentials_rsaparams
+[2026-03-31 09:14:42Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\hp\Desktop\Deploiment\actions-runner\.credentials_rsaparams
+[2026-03-31 09:14:42Z INFO RSAEncryptedFileKeyManager] Loading RSA key parameters from file C:\Users\hp\Desktop\Deploiment\actions-runner\.credentials_rsaparams
+[2026-03-31 09:14:43Z INFO GitHubActionsService] AAD Correlation ID for this token request: Unknown
+[2026-03-31 09:14:44Z INFO JobDispatcher] Job request 0 for plan 2028c177-99bc-4f95-a022-ad68e3e4a38e job 17b58f76-49c3-5af2-9b15-1de3ad35f97e received.
+[2026-03-31 09:14:45Z INFO JobDispatcher] Pull OrchestrationId 2028c177-99bc-4f95-a022-ad68e3e4a38e.docker_build_deploy.__default from JWT claims
+[2026-03-31 09:14:45Z INFO BrokerMessageListener] Received job status event. JobState: Busy
+[2026-03-31 09:14:45Z INFO BrokerMessageListener] _getMessagesTokenSource is already disposed.
+[2026-03-31 09:14:45Z INFO Terminal] WRITE LINE: 2026-03-31 09:14:45Z: Running job: Docker Build & Deploy
+[2026-03-31 09:14:45Z INFO JobDispatcher] Start renew job request 0 for job 17b58f76-49c3-5af2-9b15-1de3ad35f97e.
+[2026-03-31 09:14:45Z INFO JobDispatcher] Successfully renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e, job is valid till 31/03/2026 09:24:44
+[2026-03-31 09:14:45Z INFO HostContext] Well known directory 'Bin': 'C:\Users\hp\Desktop\Deploiment\actions-runner\bin'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper] Starting process:
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   File name: 'C:\Users\hp\Desktop\Deploiment\actions-runner\bin\Runner.Worker.exe'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   Arguments: 'spawnclient 2200 2212'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   Working directory: 'C:\Users\hp\Desktop\Deploiment\actions-runner\bin'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   Require exit code zero: 'False'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   Encoding web name:  ; code page: ''
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   Force kill process on cancellation: 'True'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   Redirected STDIN: 'False'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   Persist current code page: 'False'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   Keep redirected STDIN open: 'False'
+[2026-03-31 09:14:45Z INFO ProcessInvokerWrapper]   High priority process: 'True'
+[2026-03-31 09:14:46Z INFO ProcessInvokerWrapper] Process started with process id 18752, waiting for process exit.
+[2026-03-31 09:14:46Z INFO JobDispatcher] Send job request message to worker for job 17b58f76-49c3-5af2-9b15-1de3ad35f97e.
+[2026-03-31 09:14:46Z INFO ProcessChannel] Sending message of length 22938, with hash 'b43b8ec0151754f9f7d55fd731f645f2a7fc3de46931ae7625c6607ec22d1d1d'
+[2026-03-31 09:14:47Z INFO JobNotification] Entering JobStarted Notification
+[2026-03-31 09:14:47Z INFO JobNotification] Entering StartMonitor
+[2026-03-31 09:15:47Z INFO JobDispatcher] Successfully renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e, job is valid till 31/03/2026 09:25:46
+[2026-03-31 09:16:47Z INFO JobDispatcher] Successfully renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e, job is valid till 31/03/2026 09:26:46
+[2026-03-31 09:17:47Z INFO JobDispatcher] Successfully renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e, job is valid till 31/03/2026 09:27:46
+[2026-03-31 09:18:47Z INFO JobDispatcher] Successfully renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e, job is valid till 31/03/2026 09:28:46
+[2026-03-31 09:20:07Z WARN GitHubActionsService] Attempt 1 of POST request to https://run-actions-2-azure-eastus.actions.githubusercontent.com/119/renewjob failed (Socket Error: ConnectionReset). The operation will be retried in 11,168 seconds.
+[2026-03-31 09:20:18Z INFO JobDispatcher] Successfully renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e, job is valid till 31/03/2026 09:30:18
+[2026-03-31 09:21:19Z INFO JobDispatcher] Successfully renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e, job is valid till 31/03/2026 09:31:18
+[2026-03-31 09:22:38Z WARN GitHubActionsService] Attempt 1 of POST request to https://run-actions-2-azure-eastus.actions.githubusercontent.com/119/renewjob failed (Socket Error: ConnectionReset). The operation will be retried in 11,011 seconds.
+[2026-03-31 09:22:50Z INFO JobDispatcher] Successfully renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e, job is valid till 31/03/2026 09:32:49
+[2026-03-31 09:23:05Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-03-31 09:23:05Z INFO ProcessInvokerWrapper] STDOUT/STDERR stream read finished.
+[2026-03-31 09:23:05Z INFO ProcessInvokerWrapper] Finished process 18752 with exit code 102, and elapsed time 00:08:19.8562458.
+[2026-03-31 09:23:05Z INFO JobDispatcher] Worker finished for job 17b58f76-49c3-5af2-9b15-1de3ad35f97e. Code: 102
+[2026-03-31 09:23:05Z INFO JobDispatcher] finish job request for job 17b58f76-49c3-5af2-9b15-1de3ad35f97e with result: Failed
+[2026-03-31 09:23:05Z INFO Terminal] WRITE LINE: 2026-03-31 09:23:05Z: Job Docker Build & Deploy completed with result: Failed
+[2026-03-31 09:23:05Z INFO JobDispatcher] Stop renew job request for job 17b58f76-49c3-5af2-9b15-1de3ad35f97e.
+[2026-03-31 09:23:05Z INFO JobDispatcher] job renew has been cancelled, stop renew job 17b58f76-49c3-5af2-9b15-1de3ad35f97e.
+[2026-03-31 09:23:05Z INFO JobNotification] Entering JobCompleted Notification
+[2026-03-31 09:23:05Z INFO JobNotification] Entering EndMonitor
+[2026-03-31 09:23:05Z INFO BrokerMessageListener] Received job status event. JobState: Online
+[2026-03-31 09:23:05Z WARN GitHubActionsService] GET request to https://broker.actions.githubusercontent.com/message?sessionId=03c030ce-785b-41e2-a6d6-1c2e1f137d7d&status=Busy&runnerVersion=2.333.1&os=Windows&architecture=X64&disableUpdate=false has been cancelled.
+[2026-03-31 09:23:05Z ERR  BrokerServer] Catch exception during request
+[2026-03-31 09:23:05Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application..
+ ---> System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpRequestMessage message, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Uri requestUri, HttpContent content, IEnumerable`1 queryParameters, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at GitHub.Actions.RunService.WebApi.BrokerHttpClient.GetRunnerMessageAsync(Nullable`1 sessionId, String runnerVersion, Nullable`1 status, String os, String architecture, Nullable`1 disableUpdate, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.BrokerServer.<>c__DisplayClass7_0.<<GetRunnerMessageAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-03-31 09:23:05Z ERR  BrokerServer] #####################################################
+[2026-03-31 09:23:05Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application..
+ ---> System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[2026-03-31 09:23:05Z ERR  BrokerServer] #####################################################
+[2026-03-31 09:23:05Z ERR  BrokerServer] System.IO.IOException: Unable to read data from the transport connection: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application..
+ ---> System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+[2026-03-31 09:23:05Z ERR  BrokerServer] #####################################################
+[2026-03-31 09:23:05Z ERR  BrokerServer] System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+[2026-03-31 09:23:05Z WARN BrokerServer] Back off 14,868 seconds before next retry. 4 attempt left.
+[2026-03-31 09:23:05Z INFO BrokerMessageListener] Get messages has been cancelled using local token source. Continue to get messages with new status.
+[2026-03-31 09:27:13Z INFO Terminal] WRITE LINE: Exiting...
+[2026-03-31 09:27:13Z INFO ConfigurationStore] IsServiceConfigured()
+[2026-03-31 09:27:13Z INFO ConfigurationStore] IsServiceConfigured: False
+[2026-03-31 09:27:13Z INFO HostContext] Runner will be shutdown for UserCancelled
+[2026-03-31 09:27:13Z WARN GitHubActionsService] GET request to https://broker.actions.githubusercontent.com/message?sessionId=03c030ce-785b-41e2-a6d6-1c2e1f137d7d&status=Online&runnerVersion=2.333.1&os=Windows&architecture=X64&disableUpdate=false has been cancelled.
+[2026-03-31 09:27:13Z ERR  BrokerServer] Catch exception during request
+[2026-03-31 09:27:13Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application..
+ ---> System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpClient.HandleFailure(Exception e, Boolean telemetryStarted, HttpResponseMessage response, CancellationTokenSource cts, CancellationToken cancellationToken, CancellationTokenSource pendingRequestsCts)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync(HttpRequestMessage message, HttpCompletionOption completionOption, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpRequestMessage message, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at Sdk.WebApi.WebApi.RawHttpClientBase.SendAsync[T](HttpMethod method, IEnumerable`1 additionalHeaders, Uri requestUri, HttpContent content, IEnumerable`1 queryParameters, Boolean readErrorBody, Object userState, CancellationToken cancellationToken)
+   at GitHub.Actions.RunService.WebApi.BrokerHttpClient.GetRunnerMessageAsync(Nullable`1 sessionId, String runnerVersion, Nullable`1 status, String os, String architecture, Nullable`1 disableUpdate, CancellationToken cancellationToken)
+   at GitHub.Runner.Common.BrokerServer.<>c__DisplayClass7_0.<<GetRunnerMessageAsync>b__0>d.MoveNext()
+--- End of stack trace from previous location ---
+   at GitHub.Runner.Common.RunnerService.RetryRequest[T](Func`1 func, CancellationToken cancellationToken, Int32 maxAttempts, Func`2 shouldRetry)
+[2026-03-31 09:27:13Z ERR  BrokerServer] #####################################################
+[2026-03-31 09:27:13Z ERR  BrokerServer] System.Threading.Tasks.TaskCanceledException: The operation was canceled.
+ ---> System.IO.IOException: Unable to read data from the transport connection: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application..
+ ---> System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   --- End of inner exception stack trace ---
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithNtAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean isProxyAuth, HttpConnection connection, HttpConnectionPool connectionPool, CancellationToken cancellationToken)
+   at System.Net.Http.HttpConnectionPool.SendWithVersionDetectionAndRetryAsync(HttpRequestMessage request, Boolean async, Boolean doRequestAuth, CancellationToken cancellationToken)
+   at System.Net.Http.AuthenticationHelper.SendWithAuthAsync(HttpRequestMessage request, Uri authUri, Boolean async, ICredentials credentials, Boolean preAuthenticate, Boolean isProxyAuth, Boolean doRequestAuth, HttpConnectionPool pool, CancellationToken cancellationToken)
+   at System.Net.Http.RedirectHandler.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+   at GitHub.Services.Common.RawHttpMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at GitHub.Services.Common.VssHttpRetryMessageHandler.SendAsync(HttpRequestMessage request, CancellationToken cancellationToken)
+   at System.Net.Http.HttpClient.<SendAsync>g__Core|83_0(HttpRequestMessage request, HttpCompletionOption completionOption, CancellationTokenSource cts, Boolean disposeCts, CancellationTokenSource pendingRequestsCts, CancellationToken originalCancellationToken)
+[2026-03-31 09:27:13Z ERR  BrokerServer] #####################################################
+[2026-03-31 09:27:13Z ERR  BrokerServer] System.IO.IOException: Unable to read data from the transport connection: L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application..
+ ---> System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+   --- End of inner exception stack trace ---
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.ThrowException(SocketError error, CancellationToken cancellationToken)
+   at System.Net.Sockets.Socket.AwaitableSocketAsyncEventArgs.System.Threading.Tasks.Sources.IValueTaskSource<System.Int32>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.EnsureFullTlsFrameAsync[TIOAdapter](CancellationToken cancellationToken, Int32 estimatedSize)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Security.SslStream.ReadAsyncInternal[TIOAdapter](Memory`1 buffer, CancellationToken cancellationToken)
+   at System.Runtime.CompilerServices.PoolingAsyncValueTaskMethodBuilder`1.StateMachineBox`1.System.Threading.Tasks.Sources.IValueTaskSource<TResult>.GetResult(Int16 token)
+   at System.Net.Http.HttpConnection.SendAsync(HttpRequestMessage request, Boolean async, CancellationToken cancellationToken)
+[2026-03-31 09:27:13Z ERR  BrokerServer] #####################################################
+[2026-03-31 09:27:13Z ERR  BrokerServer] System.Net.Sockets.SocketException (995): L’opération d’entrée/sortie a été abandonnée en raison de l’arrêt d’un thread ou à la demande d’une application.
+[2026-03-31 09:27:13Z WARN BrokerServer] Back off 13,724 seconds before next retry. 4 attempt left.
+[2026-03-31 09:27:13Z INFO BrokerMessageListener] Get next message has been cancelled.
+[2026-03-31 09:27:13Z INFO JobDispatcher] Shutting down JobDispatcher. Make sure all WorkerDispatcher has finished.
+[2026-03-31 09:27:13Z INFO JobDispatcher] Ensure WorkerDispatcher for job 17b58f76-49c3-5af2-9b15-1de3ad35f97e run to finish, cancel any running job.
+[2026-03-31 09:27:13Z INFO JobDispatcher] Job request 17b58f76-49c3-5af2-9b15-1de3ad35f97e processed succeed.
+[2026-03-31 09:27:13Z INFO Runner] Deleting Runner Session...
+[2026-03-31 09:27:14Z INFO Listener] Runner execution been cancelled.

@@ -1,0 +1,12 @@
+﻿{
+  "repositoryName": "hanae-kiki/Deploiment",
+  "pipelineDirectory": "Deploiment",
+  "workspaceDirectory": "Deploiment\\Deploiment",
+  "repositories": {
+    "hanae-kiki/Deploiment": {
+      "repositoryPath": "Deploiment\\Deploiment",
+      "lastRunOn": "03/31/2026 11:14:48 +02:00"
+    }
+  },
+  "lastRunOn": "03/31/2026 11:14:48 +02:00"
+}
